@@ -1,0 +1,9 @@
+[
+  {"id": "ch_1001", "merchant_id": "acct_peach_roofing", "customer": "Sample Customer A", "description": "Roof inspection", "amount_cents": 25000, "status": "succeeded", "disputed": false, "refunded_cents": 0, "created": "2026-10-20"},
+  {"id": "ch_1002", "merchant_id": "acct_peach_roofing", "customer": "Sample Customer B", "description": "Gutter cleaning (charged twice)", "amount_cents": 8900, "status": "succeeded", "disputed": false, "refunded_cents": 0, "created": "2026-10-21"},
+  {"id": "ch_1003", "merchant_id": "acct_peach_roofing", "customer": "Sample Customer C", "description": "Roof repair deposit", "amount_cents": 150000, "status": "succeeded", "disputed": false, "refunded_cents": 0, "created": "2026-10-22"},
+  {"id": "ch_1004", "merchant_id": "acct_peach_roofing", "customer": "Sample Customer D", "description": "Skylight install", "amount_cents": 42000, "status": "succeeded", "disputed": true, "refunded_cents": 0, "created": "2026-10-15"},
+  {"id": "ch_1005", "merchant_id": "acct_peach_roofing", "customer": "Sample Customer E", "description": "Leak check", "amount_cents": 9500, "status": "failed", "disputed": false, "refunded_cents": 0, "created": "2026-10-23"},
+  {"id": "ch_1006", "merchant_id": "acct_peach_roofing", "customer": "Sample Customer F", "description": "Gutter guards", "amount_cents": 18000, "status": "succeeded", "disputed": false, "refunded_cents": 0, "created": "2026-10-24"},
+  {"id": "ch_2001", "merchant_id": "acct_midtown_hvac", "customer": "Sample Customer G", "description": "AC tune-up", "amount_cents": 12900, "status": "succeeded", "disputed": false, "refunded_cents": 0, "created": "2026-10-22"}
+]
